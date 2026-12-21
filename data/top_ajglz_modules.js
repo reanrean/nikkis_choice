@@ -3,6 +3,7 @@ var auto_skip = ['不使用'];
 var modules_top = [
 //modulename, title, searchType, searchString, mode
 //searchType: 0-hardcode_name, 1-set
+['最新活动','汐海沉梦',1,'汐海沉梦',''], //活动
 ['最新活动','时光挚愿',1,'时光挚愿',''], //活动
 ['最新活动','爱的箴言',1,'爱的箴言',''], //充值 可删
 ['最新活动','糖霜与美梦',1,'糖霜与美梦',''], //登录 可删
